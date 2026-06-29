@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Tanya Convent School — Where Every Child Finds Their Brightest Future</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          'surface':                   '#fcf9f8',
+          'surface-dim':               '#dcd9d9',
+          'surface-bright':            '#fcf9f8',
+          'surface-container-lowest':  '#ffffff',
+          'surface-container-low':     '#f6f3f2',
+          'surface-container':         '#f0eded',
+          'surface-container-high':    '#eae7e7',
+          'surface-container-highest': '#e5e2e1',
+          'on-surface':                '#1c1b1b',
+          'on-surface-variant':        '#514534',
+          'inverse-surface':           '#313030',
+          'inverse-on-surface':        '#f3f0ef',
+          'outline':                   '#847562',
+          'outline-variant':           '#d6c4ae',
+          'surface-tint':              '#815500',
+          'primary':                   '#815500',
+          'on-primary':                '#ffffff',
+          'primary-container':         '#e8a020',
+          'on-primary-container':      '#5b3b00',
+          'inverse-primary':           '#ffb94c',
+          'secondary':                 '#1b6c42',
+          'on-secondary':              '#ffffff',
+          'secondary-container':       '#a5f4bf',
+          'on-secondary-container':    '#237248',
+          'tertiary':                  '#b02d21',
+          'on-tertiary':               '#ffffff',
+          'tertiary-container':        '#ff8f7f',
+          'on-tertiary-container':     '#870c07',
+          'error':                     '#ba1a1a',
+          'on-error':                  '#ffffff',
+          'error-container':           '#ffdad6',
+          'background':                '#fcf9f8',
+          'on-background':             '#1c1b1b',
+        },
+        fontFamily: {
+          'display': ['"Playfair Display"', 'serif'],
+          'sans':    ['"DM Sans"', 'sans-serif'],
+        },
+        fontSize: {
+          'display-lg':        ['64px',  { lineHeight:'72px',  letterSpacing:'-0.02em', fontWeight:'700' }],
+          'display-lg-mobile': ['40px',  { lineHeight:'48px',  fontWeight:'700' }],
+          'headline-lg':       ['48px',  { lineHeight:'56px',  fontWeight:'600' }],
+          'headline-lg-mobile':['32px',  { lineHeight:'40px',  fontWeight:'600' }],
+          'headline-md':       ['32px',  { lineHeight:'40px',  fontWeight:'600' }],
+          'body-lg':           ['18px',  { lineHeight:'28px',  fontWeight:'400' }],
+          'body-md':           ['16px',  { lineHeight:'24px',  fontWeight:'400' }],
+          'label-md':          ['14px',  { lineHeight:'20px',  letterSpacing:'0.05em', fontWeight:'500' }],
+        },
+        borderRadius: {
+          'sm':      '0.25rem',
+          'DEFAULT': '0.5rem',
+          'md':      '0.75rem',
+          'lg':      '1rem',
+          'xl':      '1.5rem',
+          'full':    '9999px',
+        },
+        maxWidth: { 'site': '1200px' },
+        boxShadow: {
+          'card': '0 8px 24px -4px rgba(28,27,27,0.05), 0 2px 8px -2px rgba(28,27,27,0.04)',
+          'card-hover': '0 16px 40px -8px rgba(28,27,27,0.10)',
+        },
+      },
+    },
+  }
+</script>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  body { background-color:#fcf9f8; font-family:'DM Sans',sans-serif; overflow-x:hidden; color:#1c1b1b; }
+  .font-display { font-family:'Playfair Display',serif; }
+
+  /* Blobs */
+  .blob { position:absolute; border-radius:60% 40% 70% 30% / 50% 60% 40% 50%; }
+  .blob-1 { width:480px; height:480px; background:#FFF3DC; opacity:.55; filter:blur(48px); top:-120px; left:-120px; animation:morph 18s ease-in-out infinite; }
+  .blob-2 { width:360px; height:360px; background:#E8F5ED; opacity:.50; filter:blur(40px); top:700px; right:-80px; animation:morph 22s ease-in-out infinite reverse; }
+  .blob-3 { width:520px; height:520px; background:#FAF0E0; opacity:.45; filter:blur(52px); bottom:0; left:8%; animation:morph 26s ease-in-out infinite 4s; }
+  @keyframes morph {
+    0%,100% { border-radius:60% 40% 70% 30% / 50% 60% 40% 50%; }
+    33%      { border-radius:30% 70% 40% 60% / 60% 30% 70% 40%; }
+    66%      { border-radius:50% 50% 30% 70% / 40% 70% 30% 60%; }
+  }
+
+  /* Stadium shape */
+  .stadium { border-radius:9999px; overflow:hidden; }
+
+  /* Card shadow */
+  .card { box-shadow:0 8px 24px -4px rgba(28,27,27,0.05); transition:transform .3s ease, box-shadow .3s ease; }
+  .card:hover { transform:translateY(-6px); box-shadow:0 16px 40px -8px rgba(28,27,27,0.10); }
+
+  /* Material icons */
+  .material-symbols-outlined { font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24; vertical-align:middle; line-height:1; }
+
+  /* Dot grid */
+  .dot-grid { display:grid; gap:8px; }
+
+  /* Mobile menu */
+  #mobile-menu { max-height:0; overflow:hidden; transition:max-height .4s ease; }
+  #mobile-menu.open { max-height:600px; }
+
+  /* Smooth scroll offset for sticky nav */
+  [id] { scroll-margin-top:80px; }
+
+  /* Counter animation */
+  .count-up { display:inline-block; }
+
+  /* Animate on scroll */
+  .fade-up { opacity:0; transform:translateY(24px); transition:opacity .6s ease, transform .6s ease; }
+  .fade-up.visible { opacity:1; transform:translateY(0); }
+
+  /* Chip label */
+  .chip { display:inline-flex; align-items:center; gap:6px; padding:4px 12px; border-radius:9999px; font-size:14px; font-weight:500; letter-spacing:.05em; }
+
+  /* Input focus */
+  input:focus, textarea:focus { outline:none; border-color:#1b6c42; box-shadow:0 0 0 3px rgba(27,108,66,.15); }
+</style>
+</head>
+<body>
+
+<!-- ─── BACKGROUND BLOBS ─────────────────────────────────────── -->
+<div class="blob blob-1 fixed pointer-events-none z-0"></div>
+<div class="blob blob-2 fixed pointer-events-none z-0"></div>
+<div class="blob blob-3 fixed pointer-events-none z-0"></div>
+
+<!-- ─── NAVIGATION ───────────────────────────────────────────── -->
+<header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-[#EDEAE6]">
+  <div class="max-w-site mx-auto px-5 md:px-8 h-20 flex items-center justify-between">
+
+    <!-- Logo -->
+    <a href="#" class="flex items-center gap-2.5 flex-shrink-0">
+      <div class="w-9 h-9 rounded-full bg-[#815500] flex items-center justify-center shadow-sm">
+        <span class="material-symbols-outlined text-white text-base" style="font-variation-settings:'FILL' 1,'wght' 500,'opsz' 20;">school</span>
+      </div>
+      <span class="font-display font-bold text-[22px] text-[#1c1b1b] leading-none">Tanya Convent<br><span class="text-[#815500]">School</span></span>
+    </a>
+
+    <!-- Desktop Nav -->
+    <nav class="hidden lg:flex items-center gap-7">
+      <a href="#home"        class="text-label-md font-[500] text-[#815500] border-b-2 border-[#815500] pb-0.5">Home</a>
+      <a href="#about"       class="text-label-md font-[500] text-[#514534] hover:text-[#815500] transition-colors">About</a>
+      <a href="#academics"   class="text-label-md font-[500] text-[#514534] hover:text-[#815500] transition-colors">Academics</a>
+      <a href="#faculty"     class="text-label-md font-[500] text-[#514534] hover:text-[#815500] transition-colors">Faculty</a>
+      <a href="#admissions"  class="text-label-md font-[500] text-[#514534] hover:text-[#815500] transition-colors">Admissions</a>
+      <a href="#contact"     class="text-label-md font-[500] text-[#514534] hover:text-[#815500] transition-colors">Contact</a>
+    </nav>
+
+    <!-- Actions -->
+    <div class="hidden lg:flex items-center gap-5">
+      <a href="tel:+18007009999" class="flex items-center gap-1.5 text-label-md text-[#514534] hover:text-[#815500] transition-colors">
+        <span class="material-symbols-outlined text-lg">call</span>(84) 1800 700 999
+      </a>
+      <a href="#admissions" class="bg-[#e8a020] text-white px-6 py-2.5 rounded-full text-label-md font-bold hover:bg-[#815500] transition-colors shadow-sm">
+        Apply Now
+      </a>
+    </div>
+
+    <!-- Mobile burger -->
+    <button id="burger" class="lg:hidden w-10 h-10 flex flex-col justify-center gap-1.5 items-center" aria-label="Menu">
+      <span class="burger-line block w-6 h-0.5 bg-[#1c1b1b] transition-all origin-center"></span>
+      <span class="burger-line block w-6 h-0.5 bg-[#1c1b1b] transition-all"></span>
+      <span class="burger-line block w-6 h-0.5 bg-[#1c1b1b] transition-all origin-center"></span>
+    </button>
+  </div>
+
+  <!-- Mobile Nav -->
+  <div id="mobile-menu" class="lg:hidden bg-white border-t border-[#EDEAE6]">
+    <nav class="max-w-site mx-auto px-5 py-6 flex flex-col gap-4">
+      <a href="#home"       class="text-body-md text-[#1c1b1b] py-1 border-b border-[#f0eded]">Home</a>
+      <a href="#about"      class="text-body-md text-[#1c1b1b] py-1 border-b border-[#f0eded]">About</a>
+      <a href="#academics"  class="text-body-md text-[#1c1b1b] py-1 border-b border-[#f0eded]">Academics</a>
+      <a href="#faculty"    class="text-body-md text-[#1c1b1b] py-1 border-b border-[#f0eded]">Faculty</a>
+      <a href="#admissions" class="text-body-md text-[#1c1b1b] py-1 border-b border-[#f0eded]">Admissions</a>
+      <a href="#contact"    class="text-body-md text-[#1c1b1b] py-1">Contact</a>
+      <a href="#admissions" class="mt-2 bg-[#e8a020] text-white text-center px-6 py-3 rounded-full text-label-md font-bold">Apply Now</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ─── HERO ─────────────────────────────────────────────────── -->
+<section id="home" class="max-w-site mx-auto px-5 md:px-8 pt-16 pb-20 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative">
+
+  <!-- Left copy -->
+  <div class="space-y-8 z-10">
+    <div class="flex items-center gap-2">
+      <span class="w-2.5 h-2.5 rounded-full bg-[#e8a020]"></span>
+      <span class="text-label-md font-bold text-[#815500] tracking-widest uppercase">Excellence in Education</span>
+    </div>
+    <h1 class="font-display text-5xl md:text-[64px] md:leading-[72px] font-bold text-[#1c1b1b] tracking-tight">
+      Where Every Child Finds Their
+      <em class="text-[#815500] not-italic block mt-1">Brightest Future</em>
+    </h1>
+    <p class="text-body-lg text-[#514534] max-w-lg">
+      Providing a nurturing environment where academic rigour meets creative exploration, shaping the global leaders of tomorrow through holistic, human-centred development.
+    </p>
+    <div class="flex flex-wrap gap-4 items-center">
+      <a href="#academics" class="bg-[#1c1b1b] text-white px-8 py-4 rounded-full text-label-md font-bold hover:bg-[#815500] transition-colors">
+        Discover More
+      </a>
+      <a href="#about" class="flex items-center gap-2 text-label-md font-bold text-[#1c1b1b] group">
+        <span class="w-11 h-11 border-2 border-[#1c1b1b] rounded-full flex items-center justify-center group-hover:bg-[#1c1b1b] group-hover:text-white transition-all">
+          <span class="material-symbols-outlined text-base">play_arrow</span>
+        </span>
+        Watch Our Story
+      </a>
+    </div>
+
+    <!-- Social proof -->
+    <div class="flex items-center gap-3 pt-2">
+      <div class="flex -space-x-3">
+        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwLq71mbsCd-ZHLVAcF5JTShBjBrF1YtaWxt2nRRyLCNyp3Vzs9sSl_9s56hotjb7TkWyuPZCEMiWcnBLMD8e3S1GCcA34cA23eGzGpycP-OI9scI83KmhKAarK-EuH8q_yk-FwyRn9xubLKGznfiMDF4U3b2W6Sv5mpwEWjo8GUsqgc2howRsM8Y0cbjBMffknAHY5eK78Q_p3wgfLnKSzvjbzfjMjKz8jBGAt9k-5PjpgaR_HOtwIXaLD8hsUa06Qkcn0ZxHpYU" alt="" class="w-10 h-10 rounded-full border-2 border-white object-cover"/>
+        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgfIvxsO_Q1px2aD3eHpme9WazaQu4tnIj_OE5RZ6h8aS8Ndo6riuBqzCy4wTXwhNvlYWyeKpvKSdcRcr7q1jPhJCkKwIK2bIuoFQPY09pGJA0dPoIRh9-qsYmzWi_dI5FyBL8kQJmIYfw2erH_2Qv5iYtr74luuV_22Wlimi_vgCDEI_4PPKTm_CQe64_PHToh5ba6sI1CJ2JHDOXgwZJpKAs7oeCc1Zwu7QnBXpcRFjMM00Se2OtkzfmThf8nEbswG20LioF3XM" alt="" class="w-10 h-10 rounded-full border-2 border-white object-cover"/>
+        <div class="w-10 h-10 rounded-full border-2 border-white bg-[#1b6c42] flex items-center justify-center text-white text-[10px] font-bold">500+</div>
+      </div>
+      <div>
+        <div class="flex gap-0.5 mb-0.5">
+          <span class="material-symbols-outlined text-[#e8a020] text-sm" style="font-variation-settings:'FILL' 1;">star</span>
+          <span class="material-symbols-outlined text-[#e8a020] text-sm" style="font-variation-settings:'FILL' 1;">star</span>
+          <span class="material-symbols-outlined text-[#e8a020] text-sm" style="font-variation-settings:'FILL' 1;">star</span>
+          <span class="material-symbols-outlined text-[#e8a020] text-sm" style="font-variation-settings:'FILL' 1;">star</span>
+          <span class="material-symbols-outlined text-[#e8a020] text-sm" style="font-variation-settings:'FILL' 1;">star</span>
+        </div>
+        <p class="text-label-md text-[#514534]"><strong>500+</strong> Happy Students & Families</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right image collage -->
+  <div class="relative flex justify-center items-center">
+    <!-- Rotating amber halo -->
+    <div class="absolute w-[105%] h-[105%] rounded-[40%_60%_60%_40%_/_50%_50%_50%_50%] bg-[#e8a020]/10 animate-[spin_25s_linear_infinite] -z-10"></div>
+
+    <div class="grid grid-cols-2 gap-4 -rotate-6 max-w-sm lg:max-w-none">
+      <div class="space-y-4 pt-10">
+        <div class="stadium h-60 w-32 shadow-xl border-4 border-white">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHv7ZvRHXnoVz8KvqCknP1qRQXwijLCA2FR4mfz4fzo1XX72tG7aUbI9E6rKG25rs2duzcA3PaoSMnWq8Io5hV4DlAQBDe8bd2wqA0cHN5zQ-pWCzaee7HE1tyWwJ1ckYYUiUJNHP5UpZ1rTJ_swUna9mbj3Fo3hkxP8Iu_DF5f172B_tp6ehlmpRctv-aVTFdlSz-KHjG06vLmdaFl__RKKeeXbTolasr9ffZ6kzIVkHZ4BHQUKhTi9MZkigA5xmJlpC0V0e-MeI" alt="" class="w-full h-full object-cover"/>
+        </div>
+        <div class="stadium h-44 w-32 shadow-xl border-4 border-white">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxAq0KApsIv_zRKQ5QI6F_I2HT4qxPg4cyQ7shPMmT9JahwnkxQjl6iYrmfGKySLG1M4hGduymlyNxsf2vC18-nD5yN4g6BP5jDzDVRDBBxMTBVsxiecvuYgfRKU6iCBp8UJelISp7A-mMDFx7oSO9QQpvg1R8FB-kGgi44sjKk_e20JaDLW1BI5oAvlbeONKqp_NckPnxwpb2n4KipGiKLMbfcfbr6zGFc0jPwp58HgVb6_ytGPUfqcdBUBE1PHijCB3NGxqNtYw" alt="" class="w-full h-full object-cover"/>
+        </div>
+      </div>
+      <div class="space-y-4">
+        <div class="stadium h-44 w-32 shadow-xl border-4 border-white">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaod6iyFRNWXtyPLX_mq6VHH5sB2pVY1bXiV-N5x3Hi42sVH2DY-VEuuXvxraN5nAMNPCyCjqCpZ8Yvi-AOoJmvJO3OnE9hEeArkfVQWs_jwmXwffxKd_tEKWeTP7QCfU8joKX54B_UYfNe7irqrrUAhsUkrovpVnGYkfOyO65EWcOGsNQWd7tHxaXBYf9RvIRQeyT6BS46LxjkUiecuQczAdAOc-OtWkPowsWtRKlNZRvZ_UaJiIkZ5zBAGYI-Af1MqQltz8kJqE" alt="" class="w-full h-full object-cover"/>
+        </div>
+        <div class="stadium h-60 w-32 shadow-xl border-4 border-white">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR9m-UCwFcBuKkGitJyNcCwQVbvQ_fBWQaWjmgCEfPuFfTXBaykn0S_lUju-tflXv4vJnAWw5og93o0AFprjQ1AacjLiOgSs5YJHf_JFKaOrhsto6CAvgo6ZbDICJoiq5CKcqSo-Uiqhk0jIXV1P3_yEMI73__ptfod1ybitkhGLRKFShOPFHvQYXmoWlEv70in4I0L7mBTc33pZKFLw5MKKJ7sRTn5uG2g1UO47DB5TS1qUjYEOORKw-C3786XFHpAFz-qPEo0FY" alt="" class="w-full h-full object-cover"/>
+        </div>
+      </div>
+    </div>
+
+    <!-- Decorative dot grid -->
+    <div class="absolute bottom-2 right-2 grid grid-cols-5 gap-2 opacity-30">
+      <span class="w-1.5 h-1.5 rounded-full bg-[#815500]"></span><span class="w-1.5 h-1.5 rounded-full bg-[#815500]"></span><span class="w-1.5 h-1.5 rounded-full bg-[#815500]"></span><span class="w-1.5 h-1.5 rounded-full bg-[#815500]"></span><span class="w-1.5 h-1.5 rounded-full bg-[#815500]"></span>
+      <span class="w-1.5 h-1.5 rounded-full bg-[#815500]"></span><span class="w-1.5 h-1.5 rounded-full bg-[#815500]"></span><span class="w-1.5 h-1.5 rounded-full bg-[#815500]"></span><span class="w-1.5 h-1.5 rounded-full bg-[#815500]"></span><span class="w-1.5 h-1.5 rounded-full bg-[#815500]"></span>
+      <span class="w-1.5 h-1.5 rounded-full bg-[#815500]"></span><span class="w-1.5 h-1.5 rounded-full bg-[#815500]"></span><span class="w-1.5 h-1.5 rounded-full bg-[#815500]"></span><span class="w-1.5 h-1.5 rounded-full bg-[#815500]"></span><span class="w-1.5 h-1.5 rounded-full bg-[#815500]"></span>
+      <span class="w-1.5 h-1.5 rounded-full bg-[#815500]"></span><span class="w-1.5 h-1.5 rounded-full bg-[#815500]"></span><span class="w-1.5 h-1.5 rounded-full bg-[#815500]"></span><span class="w-1.5 h-1.5 rounded-full bg-[#815500]"></span><span class="w-1.5 h-1.5 rounded-full bg-[#815500]"></span>
+    </div>
+  </div>
+</section>
+
+<!-- ─── STATS TICKER BAR ──────────────────────────────────────── -->
+<div class="bg-[#1c1b1b] text-white py-6 overflow-hidden">
+  <div class="max-w-site mx-auto px-5 md:px-8">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+      <div>
+        <div class="font-display text-3xl font-bold text-[#e8a020]">15+</div>
+        <div class="text-label-md text-white/60 mt-1">National Awards</div>
+      </div>
+      <div>
+        <div class="font-display text-3xl font-bold text-[#e8a020]">120+</div>
+        <div class="text-label-md text-white/60 mt-1">Expert Faculty</div>
+      </div>
+      <div>
+        <div class="font-display text-3xl font-bold text-[#e8a020]">2,500+</div>
+        <div class="text-label-md text-white/60 mt-1">Alumni Worldwide</div>
+      </div>
+      <div>
+        <div class="font-display text-3xl font-bold text-[#e8a020]">100%</div>
+        <div class="text-label-md text-white/60 mt-1">University Placement</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ─── PROGRAMS / ACADEMICS ─────────────────────────────────── -->
+<section id="academics" class="max-w-site mx-auto px-5 md:px-8 py-20">
+  <div class="text-center space-y-3 mb-14 fade-up">
+    <div class="flex items-center justify-center gap-2">
+      <span class="w-2 h-2 rounded-full bg-[#b02d21]"></span>
+      <span class="text-label-md font-bold text-[#815500] tracking-[.2em] uppercase">Our Programs</span>
+    </div>
+    <h2 class="font-display text-headline-lg font-semibold text-[#1c1b1b]">Empowering Every Learning Stage</h2>
+    <p class="text-body-md text-[#514534] max-w-2xl mx-auto">
+      Specialised curricula that spark curiosity, nurture potential, and build the academic foundation every student deserves.
+    </p>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+    <!-- Card 1 -->
+    <article class="bg-white rounded-lg overflow-hidden card group fade-up">
+      <div class="h-56 overflow-hidden">
+        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8Tc-BtypflcclYnOXe5LGswiZuPdQMLDGUdWPEN9xi10LhIyz8jBIj8nsw0HCJy5tqMyh_NgZICCOtSaUT23LlLhueOHG-VakTjdNtgcx77aCtbzBJBCn8RJN482OnkpiSAYYe7gAty70ct7ufTjeTPBjfyZuDHJsk8WsXQC1TIJjL_FXTtyxJIGeeMHKf-CWtr_vaUtEMfU4ynbZz8OcNoI7g4yx0Z-ZzIRqqOVybUYLGDM8joJXhT7DLXSsr2qxkjklvU3FZV8" alt="Early Years classroom" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"/>
+      </div>
+      <div class="p-7 space-y-3">
+        <span class="chip bg-[#e8a020]/10 text-[#815500]">Ages 3–6</span>
+        <h3 class="font-display text-headline-md font-semibold text-[#1c1b1b]">Early Years Discovery</h3>
+        <p class="text-body-md text-[#514534]">Emotional intelligence and sensory development through play-based learning, setting joyful foundations.</p>
+        <a href="#admissions" class="inline-flex items-center gap-2 bg-[#1c1b1b] text-white px-5 py-2.5 rounded-full text-label-md font-bold hover:bg-[#815500] transition-colors mt-2">
+          Learn More <span class="material-symbols-outlined text-sm">arrow_forward</span>
+        </a>
+      </div>
+    </article>
+
+    <!-- Card 2 -->
+    <article class="bg-white rounded-lg overflow-hidden card group fade-up" style="transition-delay:.1s">
+      <div class="h-56 overflow-hidden">
+        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMKK6rW7OYAePehSBbzyoq-tkXPtamsx9njoRiJvKGMvI7BWJdh-IU1yHOZ-uK-dKPHe9XZ43CsIbQgW1WE5P_lZWtKx9STU1yw16h9dhyumvUv_VbIVxSRqmnuPKSrMAayXkR1_VFJZRv0WhUDusAbDXfN6KLrd-wZMLE4lGyJUvWjKqVahEmoU6CAFq8Wutzh_3Lamfj_YUqQJOfR6-4MWSBi09eWvKMc5Fs8TyFMeLx9jsXVjMTsN0sUxN_w_cmYkN0IleIyjk" alt="Primary school science" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"/>
+      </div>
+      <div class="p-7 space-y-3">
+        <span class="chip bg-[#1b6c42]/10 text-[#1b6c42]">Ages 6–11</span>
+        <h3 class="font-display text-headline-md font-semibold text-[#1c1b1b]">Primary Excellence</h3>
+        <p class="text-body-md text-[#514534]">Core competencies in mathematics, languages, and sciences with a focus on critical thinking.</p>
+        <a href="#admissions" class="inline-flex items-center gap-2 bg-[#1c1b1b] text-white px-5 py-2.5 rounded-full text-label-md font-bold hover:bg-[#1b6c42] transition-colors mt-2">
+          Learn More <span class="material-symbols-outlined text-sm">arrow_forward</span>
+        </a>
+      </div>
+    </article>
+
+    <!-- Card 3 -->
+    <article class="bg-white rounded-lg overflow-hidden card group fade-up" style="transition-delay:.2s">
+      <div class="h-56 overflow-hidden">
+        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1pTqgFOacT5bAqamA4EoQ7E80t3RYpC4l3xBORPTdxDbIVLPid0jf-X3jSwFHPYcY84UNi6WXYdQF3d17XLgzszZAa1SdyaXXrXd3zR8c-5GBF7UtTfBEG-9Ce5tTNn-UCcx5qtoCVJkB7COZy_G8XdLzHxElo1WeZOt-9Y3tMLr27nbzrko3VrAhzSYQW9SR3zuMIbZLW10eU7UkO0mjdj3H4D54Mlf8-4GRTTLWRpFlDkLViQUj36IBLuAY4V3VtpR457Lm1-s" alt="Secondary pathway robotics" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"/>
+      </div>
+      <div class="p-7 space-y-3">
+        <span class="chip bg-[#b02d21]/10 text-[#b02d21]">Ages 11–18</span>
+        <h3 class="font-display text-headline-md font-semibold text-[#1c1b1b]">Secondary Pathway</h3>
+        <p class="text-body-md text-[#514534]">Rigorous university-prep academics paired with career mentorship and leadership development.</p>
+        <a href="#admissions" class="inline-flex items-center gap-2 bg-[#1c1b1b] text-white px-5 py-2.5 rounded-full text-label-md font-bold hover:bg-[#b02d21] transition-colors mt-2">
+          Learn More <span class="material-symbols-outlined text-sm">arrow_forward</span>
+        </a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ─── ABOUT / MISSION ───────────────────────────────────────── -->
+<section id="about" class="relative py-24 overflow-hidden">
+  <!-- Cream blob background -->
+  <div class="absolute inset-0 -z-10 bg-[#FAF0E0]/60 scale-110 rounded-[30%_70%_70%_30%_/_30%_30%_70%_70%]"></div>
+
+  <div class="max-w-[820px] mx-auto px-5 text-center space-y-8 fade-up">
+    <div class="flex items-center justify-center gap-2">
+      <span class="w-2 h-2 rounded-full bg-[#1b6c42]"></span>
+      <span class="text-label-md font-bold text-[#514534] tracking-[.2em] uppercase">About Us</span>
+    </div>
+    <h2 class="font-display text-headline-lg font-semibold text-[#1c1b1b]">
+      Welcome to Tanya Convent School — Where Curiosity Meets Guidance
+    </h2>
+    <p class="text-body-lg text-[#514534] leading-relaxed">
+      Tanya Convent School envisions a thriving, connected community in which all of its members have dependable access to resources that enrich and empower their lives. We are a community where everyone belongs — where every student has the chance to both contribute and receive. We believe that true education starts where curiosity meets guidance, and where character is built alongside curriculum.
+    </p>
+    <p class="text-body-md text-[#514534]">
+      Founded on principles of warmth, academic prestige, and community growth, our campus is a living scrapbook — professional yet deeply human, structured yet fluid, disciplined yet creative.
+    </p>
+    <div class="flex flex-col sm:flex-row justify-center gap-4 pt-4">
+      <a href="#contact" class="bg-[#1b6c42] text-white px-10 py-4 rounded-full text-label-md font-bold hover:bg-[#155433] transition-colors flex items-center justify-center gap-2">
+        Get In Touch <span class="material-symbols-outlined text-sm">chat_bubble</span>
+      </a>
+      <a href="#about" class="border-2 border-[#1c1b1b] text-[#1c1b1b] px-10 py-4 rounded-full text-label-md font-bold hover:bg-[#1c1b1b] hover:text-white transition-all flex items-center justify-center gap-2">
+        Our History <span class="material-symbols-outlined text-sm">history_edu</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── WHY CHOOSE US ─────────────────────────────────────────── -->
+<section class="max-w-site mx-auto px-5 md:px-8 py-20">
+  <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+
+    <!-- Image cluster -->
+    <div class="relative order-2 lg:order-1 fade-up">
+      <div class="relative w-full max-w-[480px] mx-auto aspect-square">
+        <div class="w-full h-full rounded-full overflow-hidden border-[12px] border-white shadow-2xl">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgHAMM6nK8DxJQn_QVtm9AK9LtNTinaNF_6nE0OvodrMX_Q_vernpcvPYn94dwpWFmn7UvlTM3MG815cxbguRr_mkEAZ56n0OIAxcg2XWirAFSWprQeLThL-Ki-gnSzU7DR-9T5vHULGMXdxsNK0hjzQK4wO56hmXMXdjuKkWgnSAE-F7aj7eU7BxLoX2zCKYuf2Zc53wZbGefyYdxlN6Zqp2rmkVMRYYorAiji2delt0Ic--DH3UZB432n6CAm2xNtzuY6Z5Ipy0" alt="Graduation" class="w-full h-full object-cover"/>
+        </div>
+        <div class="absolute -top-10 -right-8 w-44 h-44 rounded-full overflow-hidden border-[8px] border-white shadow-xl">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLatt8NIWkye7lCAD82bhrcwc8x79tX0adlfHCvY-5LiySGe2lb1bdyex53jeEGGr1rzFBbfteZab29wTdq27xeSY8OVdtuIFTMSXFRBGQiF7M8QdjDMmpxxHgU2qUjzHmaikHnSY_VjSFmD4suDakKvG1fb6gYgiiP_zV6tRzi8852FPSnqkn2UQjIkpAPVvXtIg_DlL6Fb59TuhH9HEImEcPZwciyn0DSKhWzuYOyTvR09N1AN0d8W6kGVSVqObLKE9iMipvJXU" alt="Students sports day" class="w-full h-full object-cover"/>
+        </div>
+        <div class="absolute -bottom-6 -left-6 w-28 h-28 rounded-full overflow-hidden border-[6px] border-white shadow-xl">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAktN2CF4-SU_eoQ0rxZVA4a8X8GMU1UjW1ALyy1c7SAkcrhUrIizrRQicb9PFk3ooIES-DbnzYxe_EzgbCw8YG4Y1wGk7_w273LNB5K-s2bXNINWFeVLlw0i5BCGNPpcWLyIlxQ5QqPzDT5o0JbbWKI99Ybw7G3SYI3x7s-FknSQEMQD1omxVPMN95YA8fb-5vq66Ht-TkGA0k8YY9IXJo6DDbIdv4rLRd04oSU-nj84_LqIbbdbLn6FnajBXRWymakJpIye-Uh9s" alt="Trophy" class="w-full h-full object-cover"/>
+        </div>
+        <!-- Amber dot grid -->
+        <div class="absolute -z-10 top-1/2 -left-10 grid grid-cols-4 gap-2">
+          <span class="w-2 h-2 rounded-full bg-[#e8a020]"></span><span class="w-2 h-2 rounded-full bg-[#e8a020]"></span><span class="w-2 h-2 rounded-full bg-[#e8a020]"></span><span class="w-2 h-2 rounded-full bg-[#e8a020]"></span>
+          <span class="w-2 h-2 rounded-full bg-[#e8a020]"></span><span class="w-2 h-2 rounded-full bg-[#e8a020]"></span><span class="w-2 h-2 rounded-full bg-[#e8a020]"></span><span class="w-2 h-2 rounded-full bg-[#e8a020]"></span>
+          <span class="w-2 h-2 rounded-full bg-[#e8a020]"></span><span class="w-2 h-2 rounded-full bg-[#e8a020]"></span><span class="w-2 h-2 rounded-full bg-[#e8a020]"></span><span class="w-2 h-2 rounded-full bg-[#e8a020]"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Copy -->
+    <div class="space-y-8 order-1 lg:order-2 fade-up" style="transition-delay:.1s">
+      <div class="flex items-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-[#e8a020]"></span>
+        <span class="text-label-md font-bold text-[#815500] tracking-[.2em] uppercase">Achievements</span>
+      </div>
+      <h2 class="font-display text-headline-lg font-semibold text-[#1c1b1b]">25 Years of Academic Excellence & Community Leadership</h2>
+      <p class="text-body-md text-[#514534]">
+        Consistently ranked among the top schools for student growth and curriculum innovation, we take pride in our 100% university placement rate and alumni who are currently leading change in global industries.
+      </p>
+
+      <!-- Feature list -->
+      <ul class="space-y-4">
+        <li class="flex items-start gap-4">
+          <span class="w-8 h-8 rounded-full bg-[#e8a020]/15 flex items-center justify-center flex-shrink-0 mt-0.5">
+            <span class="w-2.5 h-2.5 rounded-full bg-[#e8a020]"></span>
+          </span>
+          <div>
+            <p class="font-semibold text-[#1c1b1b] text-body-md">Holistic Development</p>
+            <p class="text-body-md text-[#514534]">Sports, arts, music, debate — every student discovers their unique spark.</p>
+          </div>
+        </li>
+        <li class="flex items-start gap-4">
+          <span class="w-8 h-8 rounded-full bg-[#1b6c42]/15 flex items-center justify-center flex-shrink-0 mt-0.5">
+            <span class="w-2.5 h-2.5 rounded-full bg-[#1b6c42]"></span>
+          </span>
+          <div>
+            <p class="font-semibold text-[#1c1b1b] text-body-md">World-Class Faculty</p>
+            <p class="text-body-md text-[#514534]">120+ dedicated educators with advanced degrees and a passion for mentorship.</p>
+          </div>
+        </li>
+        <li class="flex items-start gap-4">
+          <span class="w-8 h-8 rounded-full bg-[#b02d21]/15 flex items-center justify-center flex-shrink-0 mt-0.5">
+            <span class="w-2.5 h-2.5 rounded-full bg-[#b02d21]"></span>
+          </span>
+          <div>
+            <p class="font-semibold text-[#1c1b1b] text-body-md">Safe, Inclusive Campus</p>
+            <p class="text-body-md text-[#514534]">A nurturing environment where every child feels they belong and can thrive.</p>
+          </div>
+        </li>
+      </ul>
+
+      <a href="#" class="inline-flex items-center gap-2 text-label-md font-bold text-[#815500] group">
+        View Our Full Achievement Report
+        <span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CAMPUS & STATS ─────────────────────────────────────────── -->
+<section class="max-w-site mx-auto px-5 md:px-8 py-20 border-t border-[#d6c4ae]">
+  <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+    <div class="space-y-8 fade-up">
+      <h2 class="font-display text-headline-lg font-semibold text-[#1c1b1b]">Give Your Child the Best Start Possible</h2>
+      <p class="text-body-lg text-[#514534]">
+        Join the Tanya Convent School family today and witness the transformation in your child's learning journey — academically, socially, and personally.
+      </p>
+      <div class="grid grid-cols-2 gap-8">
+        <div class="space-y-2">
+          <div class="w-11 h-11 rounded-full border border-[#e8a020]/40 flex items-center justify-center text-[#815500]">
+            <span class="material-symbols-outlined">workspace_premium</span>
+          </div>
+          <div class="font-display text-headline-md font-semibold text-[#1c1b1b]">15+</div>
+          <div class="text-label-md text-[#514534]">Awards Won</div>
+        </div>
+        <div class="space-y-2">
+          <div class="w-11 h-11 rounded-full border border-[#e8a020]/40 flex items-center justify-center text-[#815500]">
+            <span class="material-symbols-outlined">groups</span>
+          </div>
+          <div class="font-display text-headline-md font-semibold text-[#1c1b1b]">120+</div>
+          <div class="text-label-md text-[#514534]">Expert Staff</div>
+        </div>
+        <div class="space-y-2">
+          <div class="w-11 h-11 rounded-full border border-[#e8a020]/40 flex items-center justify-center text-[#815500]">
+            <span class="material-symbols-outlined">menu_book</span>
+          </div>
+          <div class="font-display text-headline-md font-semibold text-[#1c1b1b]">45+</div>
+          <div class="text-label-md text-[#514534]">Academic Courses</div>
+        </div>
+        <div class="space-y-2">
+          <div class="w-11 h-11 rounded-full border border-[#e8a020]/40 flex items-center justify-center text-[#815500]">
+            <span class="material-symbols-outlined">diversity_3</span>
+          </div>
+          <div class="font-display text-headline-md font-semibold text-[#1c1b1b]">2.5k</div>
+          <div class="text-label-md text-[#514534]">Alumni Worldwide</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Campus image + quote -->
+    <div class="relative fade-up" style="transition-delay:.15s">
+      <div class="rounded-[2rem] overflow-hidden shadow-2xl h-[480px]">
+        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5Y24pGlULnEc84TheGlJn6cpTCjNyN1_zWJLkeiOEI4BylL3h94984DdaaWGYeoXIJwulJ0A1vK2E_uxXEAkN_0bJMiovnGuiZNis7FJWm4BoRwvmNxTAOdphgGGur7hEb4Wx-sX4Vjo_xi0_3nbrmea_jlqUTFCPey_u6G8SvzN7aC2zzC7WrY9MyBbYlf0Hqwd257vOD2WHVaSxODg12jXdWGHy3mGkTc032vrGHpDVwAm5Htq55AllyZrtJeZ1DGtLIYuLw-s" alt="School campus" class="w-full h-full object-cover"/>
+      </div>
+      <div class="absolute -bottom-8 -right-4 md:-right-8 bg-[#a5f4bf] p-6 rounded-2xl shadow-lg border-l-8 border-[#1b6c42] max-w-[260px]">
+        <p class="text-body-md text-[#237248] italic">"The best decision we ever made for our daughter's education and character building."</p>
+        <p class="text-label-md text-[#237248] font-bold mt-3">— Mrs. Sarah Jenkins, Parent</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FACULTY ───────────────────────────────────────────────── -->
+<section id="faculty" class="py-24 bg-[#f6f3f2]">
+  <div class="max-w-site mx-auto px-5 md:px-8">
+    <div class="text-center space-y-3 mb-14 fade-up">
+      <div class="flex items-center justify-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-[#1b6c42]"></span>
+        <span class="text-label-md font-bold text-[#514534] tracking-[.2em] uppercase">Our Faculty</span>
+      </div>
+      <h2 class="font-display text-headline-lg font-semibold text-[#1c1b1b]">Meet the Minds Behind the Magic</h2>
+      <p class="text-body-md text-[#514534] max-w-xl mx-auto">
+        Our educators bring decades of experience, passion, and a genuine love for nurturing young minds.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+      <!-- Faculty 1 -->
+      <div class="text-center space-y-3 fade-up group">
+        <div class="w-36 h-36 rounded-full overflow-hidden mx-auto border-4 border-white shadow-card group-hover:border-[#e8a020] transition-colors">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgHAMM6nK8DxJQn_QVtm9AK9LtNTinaNF_6nE0OvodrMX_Q_vernpcvPYn94dwpWFmn7UvlTM3MG815cxbguRr_mkEAZ56n0OIAxcg2XWirAFSWprQeLThL-Ki-gnSzU7DR-9T5vHULGMXdxsNK0hjzQK4wO56hmXMXdjuKkWgnSAE-F7aj7eU7BxLoX2zCKYuf2Zc53wZbGefyYdxlN6Zqp2rmkVMRYYorAiji2delt0Ic--DH3UZB432n6CAm2xNtzuY6Z5Ipy0" alt="Dr. Margaret Wells" class="w-full h-full object-cover"/>
+        </div>
+        <div>
+          <p class="font-semibold text-[#1c1b1b] text-body-md">Dr. Margaret Wells</p>
+          <p class="text-label-md text-[#514534]">Head of Sciences</p>
+        </div>
+        <span class="chip bg-[#e8a020]/10 text-[#815500]">20 yrs experience</span>
+      </div>
+
+      <!-- Faculty 2 -->
+      <div class="text-center space-y-3 fade-up group" style="transition-delay:.08s">
+        <div class="w-36 h-36 rounded-full overflow-hidden mx-auto border-4 border-white shadow-card group-hover:border-[#1b6c42] transition-colors">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLatt8NIWkye7lCAD82bhrcwc8x79tX0adlfHCvY-5LiySGe2lb1bdyex53jeEGGr1rzFBbfteZab29wTdq27xeSY8OVdtuIFTMSXFRBGQiF7M8QdjDMmpxxHgU2qUjzHmaikHnSY_VjSFmD4suDakKvG1fb6gYgiiP_zV6tRzi8852FPSnqkn2UQjIkpAPVvXtIg_DlL6Fb59TuhH9HEImEcPZwciyn0DSKhWzuYOyTvR09N1AN0d8W6kGVSVqObLKE9iMipvJXU" alt="Mr. James Okafor" class="w-full h-full object-cover"/>
+        </div>
+        <div>
+          <p class="font-semibold text-[#1c1b1b] text-body-md">Mr. James Okafor</p>
+          <p class="text-label-md text-[#514534]">Head of Mathematics</p>
+        </div>
+        <span class="chip bg-[#1b6c42]/10 text-[#1b6c42]">15 yrs experience</span>
+      </div>
+
+      <!-- Faculty 3 -->
+      <div class="text-center space-y-3 fade-up group" style="transition-delay:.16s">
+        <div class="w-36 h-36 rounded-full overflow-hidden mx-auto border-4 border-white shadow-card group-hover:border-[#b02d21] transition-colors">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaod6iyFRNWXtyPLX_mq6VHH5sB2pVY1bXiV-N5x3Hi42sVH2DY-VEuuXvxraN5nAMNPCyCjqCpZ8Yvi-AOoJmvJO3OnE9hEeArkfVQWs_jwmXwffxKd_tEKWeTP7QCfU8joKX54B_UYfNe7irqrrUAhsUkrovpVnGYkfOyO65EWcOGsNQWd7tHxaXBYf9RvIRQeyT6BS46LxjkUiecuQczAdAOc-OtWkPowsWtRKlNZRvZ_UaJiIkZ5zBAGYI-Af1MqQltz8kJqE" alt="Ms. Aisha Rahman" class="w-full h-full object-cover"/>
+        </div>
+        <div>
+          <p class="font-semibold text-[#1c1b1b] text-body-md">Ms. Aisha Rahman</p>
+          <p class="text-label-md text-[#514534]">Head of Arts & Humanities</p>
+        </div>
+        <span class="chip bg-[#b02d21]/10 text-[#b02d21]">12 yrs experience</span>
+      </div>
+
+      <!-- Faculty 4 -->
+      <div class="text-center space-y-3 fade-up group" style="transition-delay:.24s">
+        <div class="w-36 h-36 rounded-full overflow-hidden mx-auto border-4 border-white shadow-card group-hover:border-[#e8a020] transition-colors">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAktN2CF4-SU_eoQ0rxZVA4a8X8GMU1UjW1ALyy1c7SAkcrhUrIizrRQicb9PFk3ooIES-DbnzYxe_EzgbCw8YG4Y1wGk7_w273LNB5K-s2bXNINWFeVLlw0i5BCGNPpcWLyIlxQ5QqPzDT5o0JbbWKI99Ybw7G3SYI3x7s-FknSQEMQD1omxVPMN95YA8fb-5vq66Ht-TkGA0k8YY9IXJo6DDbIdv4rLRd04oSU-nj84_LqIbbdbLn6FnajBXRWymakJpIye-Uh9s" alt="Dr. Samuel Cheng" class="w-full h-full object-cover"/>
+        </div>
+        <div>
+          <p class="font-semibold text-[#1c1b1b] text-body-md">Dr. Samuel Cheng</p>
+          <p class="text-label-md text-[#514534]">Head of Technology</p>
+        </div>
+        <span class="chip bg-[#e8a020]/10 text-[#815500]">18 yrs experience</span>
+      </div>
+    </div>
+
+    <div class="text-center mt-12 fade-up">
+      <a href="#" class="inline-flex items-center gap-2 border-2 border-[#1c1b1b] text-[#1c1b1b] px-8 py-3 rounded-full text-label-md font-bold hover:bg-[#1c1b1b] hover:text-white transition-all">
+        View All Faculty <span class="material-symbols-outlined text-sm">arrow_forward</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── TESTIMONIALS ──────────────────────────────────────────── -->
+<section class="max-w-site mx-auto px-5 md:px-8 py-20">
+  <div class="text-center space-y-3 mb-14 fade-up">
+    <div class="flex items-center justify-center gap-2">
+      <span class="w-2 h-2 rounded-full bg-[#e8a020]"></span>
+      <span class="text-label-md font-bold text-[#815500] tracking-[.2em] uppercase">Testimonials</span>
+    </div>
+    <h2 class="font-display text-headline-lg font-semibold text-[#1c1b1b]">Words From Our Community</h2>
+    <p class="text-body-md text-[#514534] max-w-lg mx-auto">Parents, students, and alumni share their Tanya Convent School experience.</p>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+    <!-- Testimonial 1 -->
+    <div class="bg-white rounded-lg p-8 card fade-up space-y-5">
+      <div class="flex gap-0.5">
+        <span class="material-symbols-outlined text-[#e8a020] text-lg" style="font-variation-settings:'FILL' 1;">star</span>
+        <span class="material-symbols-outlined text-[#e8a020] text-lg" style="font-variation-settings:'FILL' 1;">star</span>
+        <span class="material-symbols-outlined text-[#e8a020] text-lg" style="font-variation-settings:'FILL' 1;">star</span>
+        <span class="material-symbols-outlined text-[#e8a020] text-lg" style="font-variation-settings:'FILL' 1;">star</span>
+        <span class="material-symbols-outlined text-[#e8a020] text-lg" style="font-variation-settings:'FILL' 1;">star</span>
+      </div>
+      <p class="text-body-md text-[#514534] italic leading-relaxed">"Tanya Convent School completely transformed my son's relationship with learning. He went from dreading school to absolutely thriving. The teachers genuinely care about every child."</p>
+      <div class="flex items-center gap-3 pt-2 border-t border-[#EDEAE6]">
+        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwLq71mbsCd-ZHLVAcF5JTShBjBrF1YtaWxt2nRRyLCNyp3Vzs9sSl_9s56hotjb7TkWyuPZCEMiWcnBLMD8e3S1GCcA34cA23eGzGpycP-OI9scI83KmhKAarK-EuH8q_yk-FwyRn9xubLKGznfiMDF4U3b2W6Sv5mpwEWjo8GUsqgc2howRsM8Y0cbjBMffknAHY5eK78Q_p3wgfLnKSzvjbzfjMjKz8jBGAt9k-5PjpgaR_HOtwIXaLD8hsUa06Qkcn0ZxHpYU" alt="" class="w-10 h-10 rounded-full object-cover border-2 border-[#e8a020]"/>
+        <div>
+          <p class="font-semibold text-[#1c1b1b] text-body-md">Mrs. Priya Nair</p>
+          <p class="text-label-md text-[#514534]">Parent of Year 5 student</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Testimonial 2 -->
+    <div class="bg-[#1b6c42] rounded-lg p-8 card fade-up space-y-5" style="transition-delay:.1s">
+      <div class="flex gap-0.5">
+        <span class="material-symbols-outlined text-[#a5f4bf] text-lg" style="font-variation-settings:'FILL' 1;">star</span>
+        <span class="material-symbols-outlined text-[#a5f4bf] text-lg" style="font-variation-settings:'FILL' 1;">star</span>
+        <span class="material-symbols-outlined text-[#a5f4bf] text-lg" style="font-variation-settings:'FILL' 1;">star</span>
+        <span class="material-symbols-outlined text-[#a5f4bf] text-lg" style="font-variation-settings:'FILL' 1;">star</span>
+        <span class="material-symbols-outlined text-[#a5f4bf] text-lg" style="font-variation-settings:'FILL' 1;">star</span>
+      </div>
+      <p class="text-body-md text-white/90 italic leading-relaxed">"The Secondary Pathway programme prepared me for university better than I ever expected. My critical thinking and confidence grew enormously. I'm now studying at Oxford — thank you Tanya Convent School."</p>
+      <div class="flex items-center gap-3 pt-2 border-t border-white/20">
+        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgfIvxsO_Q1px2aD3eHpme9WazaQu4tnIj_OE5RZ6h8aS8Ndo6riuBqzCy4wTXwhNvlYWyeKpvKSdcRcr7q1jPhJCkKwIK2bIuoFQPY09pGJA0dPoIRh9-qsYmzWi_dI5FyBL8kQJmIYfw2erH_2Qv5iYtr74luuV_22Wlimi_vgCDEI_4PPKTm_CQe64_PHToh5ba6sI1CJ2JHDOXgwZJpKAs7oeCc1Zwu7QnBXpcRFjMM00Se2OtkzfmThf8nEbswG20LioF3XM" alt="" class="w-10 h-10 rounded-full object-cover border-2 border-white"/>
+        <div>
+          <p class="font-semibold text-white text-body-md">Kwame Asante</p>
+          <p class="text-label-md text-white/70">Alumnus, Class of 2022</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Testimonial 3 -->
+    <div class="bg-white rounded-lg p-8 card fade-up space-y-5" style="transition-delay:.2s">
+      <div class="flex gap-0.5">
+        <span class="material-symbols-outlined text-[#e8a020] text-lg" style="font-variation-settings:'FILL' 1;">star</span>
+        <span class="material-symbols-outlined text-[#e8a020] text-lg" style="font-variation-settings:'FILL' 1;">star</span>
+        <span class="material-symbols-outlined text-[#e8a020] text-lg" style="font-variation-settings:'FILL' 1;">star</span>
+        <span class="material-symbols-outlined text-[#e8a020] text-lg" style="font-variation-settings:'FILL' 1;">star</span>
+        <span class="material-symbols-outlined text-[#e8a020] text-lg" style="font-variation-settings:'FILL' 1;">star</span>
+      </div>
+      <p class="text-body-md text-[#514534] italic leading-relaxed">"The campus feels like a second home. The faculty here don't just teach — they mentor, encourage, and inspire. My daughter looks forward to every single school day."</p>
+      <div class="flex items-center gap-3 pt-2 border-t border-[#EDEAE6]">
+        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHv7ZvRHXnoVz8KvqCknP1qRQXwijLCA2FR4mfz4fzo1XX72tG7aUbI9E6rKG25rs2duzcA3PaoSMnWq8Io5hV4DlAQBDe8bd2wqA0cHN5zQ-pWCzaee7HE1tyWwJ1ckYYUiUJNHP5UpZ1rTJ_swUna9mbj3Fo3hkxP8Iu_DF5f172B_tp6ehlmpRctv-aVTFdlSz-KHjG06vLmdaFl__RKKeeXbTolasr9ffZ6kzIVkHZ4BHQUKhTi9MZkigA5xmJlpC0V0e-MeI" alt="" class="w-10 h-10 rounded-full object-cover border-2 border-[#e8a020]"/>
+        <div>
+          <p class="font-semibold text-[#1c1b1b] text-body-md">Mr. David Yeboah</p>
+          <p class="text-label-md text-[#514534]">Parent of Year 8 student</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── NEWS & EVENTS ─────────────────────────────────────────── -->
+<section id="news" class="py-20 bg-[#f6f3f2]">
+  <div class="max-w-site mx-auto px-5 md:px-8">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12 fade-up">
+      <div class="space-y-2">
+        <div class="flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-[#b02d21]"></span>
+          <span class="text-label-md font-bold text-[#514534] tracking-[.2em] uppercase">News & Events</span>
+        </div>
+        <h2 class="font-display text-headline-lg font-semibold text-[#1c1b1b]">Stay in the Know</h2>
+      </div>
+      <a href="#" class="text-label-md font-bold text-[#815500] flex items-center gap-1 hover:gap-2 transition-all">
+        View All News <span class="material-symbols-outlined text-base">arrow_forward</span>
+      </a>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <!-- News 1 -->
+      <article class="bg-white rounded-lg overflow-hidden card group fade-up">
+        <div class="h-48 overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR9m-UCwFcBuKkGitJyNcCwQVbvQ_fBWQaWjmgCEfPuFfTXBaykn0S_lUju-tflXv4vJnAWw5og93o0AFprjQ1AacjLiOgSs5YJHf_JFKaOrhsto6CAvgo6ZbDICJoiq5CKcqSo-Uiqhk0jIXV1P3_yEMI73__ptfod1ybitkhGLRKFShOPFHvQYXmoWlEv70in4I0L7mBTc33pZKFLw5MKKJ7sRTn5uG2g1UO47DB5TS1qUjYEOORKw-C3786XFHpAFz-qPEo0FY" alt="Art Studio" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"/>
+        </div>
+        <div class="p-6 space-y-3">
+          <div class="flex items-center gap-2">
+            <span class="chip bg-[#e8a020]/15 text-[#815500]">Event</span>
+            <span class="text-label-md text-[#514534]">15 Jul 2026</span>
+          </div>
+          <h3 class="font-display text-xl font-semibold text-[#1c1b1b] group-hover:text-[#815500] transition-colors">Annual Arts Festival Returns to Campus</h3>
+          <p class="text-body-md text-[#514534]">Students showcase their creative work across painting, sculpture, music, and drama in our biggest event of the year.</p>
+          <a href="#" class="inline-flex items-center gap-1 text-label-md font-bold text-[#815500] hover:gap-2 transition-all">
+            Read More <span class="material-symbols-outlined text-sm">arrow_forward</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- News 2 -->
+      <article class="bg-white rounded-lg overflow-hidden card group fade-up" style="transition-delay:.1s">
+        <div class="h-48 overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMKK6rW7OYAePehSBbzyoq-tkXPtamsx9njoRiJvKGMvI7BWJdh-IU1yHOZ-uK-dKPHe9XZ43CsIbQgW1WE5P_lZWtKx9STU1yw16h9dhyumvUv_VbIVxSRqmnuPKSrMAayXkR1_VFJZRv0WhUDusAbDXfN6KLrd-wZMLE4lGyJUvWjKqVahEmoU6CAFq8Wutzh_3Lamfj_YUqQJOfR6-4MWSBi09eWvKMc5Fs8TyFMeLx9jsXVjMTsN0sUxN_w_cmYkN0IleIyjk" alt="Science Lab" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"/>
+        </div>
+        <div class="p-6 space-y-3">
+          <div class="flex items-center gap-2">
+            <span class="chip bg-[#1b6c42]/10 text-[#1b6c42]">News</span>
+            <span class="text-label-md text-[#514534]">8 Jul 2026</span>
+          </div>
+          <h3 class="font-display text-xl font-semibold text-[#1c1b1b] group-hover:text-[#815500] transition-colors">New Science Wing Opens with State-of-the-Art Labs</h3>
+          <p class="text-body-md text-[#514534]">Our newly built STEM wing features six fully equipped laboratories, a robotics studio, and a 3D printing hub for all year groups.</p>
+          <a href="#" class="inline-flex items-center gap-1 text-label-md font-bold text-[#815500] hover:gap-2 transition-all">
+            Read More <span class="material-symbols-outlined text-sm">arrow_forward</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- News 3 -->
+      <article class="bg-white rounded-lg overflow-hidden card group fade-up" style="transition-delay:.2s">
+        <div class="h-48 overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaod6iyFRNWXtyPLX_mq6VHH5sB2pVY1bXiV-N5x3Hi42sVH2DY-VEuuXvxraN5nAMNPCyCjqCpZ8Yvi-AOoJmvJO3OnE9hEeArkfVQWs_jwmXwffxKd_tEKWeTP7QCfU8joKX54B_UYfNe7irqrrUAhsUkrovpVnGYkfOyO65EWcOGsNQWd7tHxaXBYf9RvIRQeyT6BS46LxjkUiecuQczAdAOc-OtWkPowsWtRKlNZRvZ_UaJiIkZ5zBAGYI-Af1MqQltz8kJqE" alt="Sports" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"/>
+        </div>
+        <div class="p-6 space-y-3">
+          <div class="flex items-center gap-2">
+            <span class="chip bg-[#b02d21]/10 text-[#b02d21]">Sport</span>
+            <span class="text-label-md text-[#514534]">1 Jul 2026</span>
+          </div>
+          <h3 class="font-display text-xl font-semibold text-[#1c1b1b] group-hover:text-[#815500] transition-colors">Athletics Team Wins Regional Championship</h3>
+          <p class="text-body-md text-[#514534]">Congratulations to our track and field team on a historic first-place finish at the Regional Schools Athletics Championships.</p>
+          <a href="#" class="inline-flex items-center gap-1 text-label-md font-bold text-[#815500] hover:gap-2 transition-all">
+            Read More <span class="material-symbols-outlined text-sm">arrow_forward</span>
+          </a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ─── GALLERY ───────────────────────────────────────────────── -->
+<section class="max-w-site mx-auto px-5 md:px-8 py-20">
+  <div class="text-center space-y-3 mb-12 fade-up">
+    <div class="flex items-center justify-center gap-2">
+      <span class="w-2 h-2 rounded-full bg-[#1b6c42]"></span>
+      <span class="text-label-md font-bold text-[#514534] tracking-[.2em] uppercase">Gallery</span>
+    </div>
+    <h2 class="font-display text-headline-lg font-semibold text-[#1c1b1b]">Life at Tanya Convent School</h2>
+    <p class="text-body-md text-[#514534] max-w-lg mx-auto">A glimpse into our vibrant campus, creative spaces, and the daily lives of our students.</p>
+  </div>
+
+  <!-- Masonry-style grid -->
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-4 fade-up">
+    <div class="rounded-lg overflow-hidden h-52 md:h-64 col-span-2 shadow-card hover:shadow-card-hover transition-shadow">
+      <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5Y24pGlULnEc84TheGlJn6cpTCjNyN1_zWJLkeiOEI4BylL3h94984DdaaWGYeoXIJwulJ0A1vK2E_uxXEAkN_0bJMiovnGuiZNis7FJWm4BoRwvmNxTAOdphgGGur7hEb4Wx-sX4Vjo_xi0_3nbrmea_jlqUTFCPey_u6G8SvzN7aC2zzC7WrY9MyBbYlf0Hqwd257vOD2WHVaSxODg12jXdWGHy3mGkTc032vrGHpDVwAm5Htq55AllyZrtJeZ1DGtLIYuLw-s" alt="Campus" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"/>
+    </div>
+    <div class="rounded-lg overflow-hidden h-52 md:h-64 shadow-card hover:shadow-card-hover transition-shadow">
+      <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR9m-UCwFcBuKkGitJyNcCwQVbvQ_fBWQaWjmgCEfPuFfTXBaykn0S_lUju-tflXv4vJnAWw5og93o0AFprjQ1AacjLiOgSs5YJHf_JFKaOrhsto6CAvgo6ZbDICJoiq5CKcqSo-Uiqhk0jIXV1P3_yEMI73__ptfod1ybitkhGLRKFShOPFHvQYXmoWlEv70in4I0L7mBTc33pZKFLw5MKKJ7sRTn5uG2g1UO47DB5TS1qUjYEOORKw-C3786XFHpAFz-qPEo0FY" alt="Art" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"/>
+    </div>
+    <div class="rounded-lg overflow-hidden h-52 md:h-64 shadow-card hover:shadow-card-hover transition-shadow">
+      <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHv7ZvRHXnoVz8KvqCknP1qRQXwijLCA2FR4mfz4fzo1XX72tG7aUbI9E6rKG25rs2duzcA3PaoSMnWq8Io5hV4DlAQBDe8bd2wqA0cHN5zQ-pWCzaee7HE1tyWwJ1ckYYUiUJNHP5UpZ1rTJ_swUna9mbj3Fo3hkxP8Iu_DF5f172B_tp6ehlmpRctv-aVTFdlSz-KHjG06vLmdaFl__RKKeeXbTolasr9ffZ6kzIVkHZ4BHQUKhTi9MZkigA5xmJlpC0V0e-MeI" alt="Students" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"/>
+    </div>
+    <div class="rounded-lg overflow-hidden h-52 md:h-64 shadow-card hover:shadow-card-hover transition-shadow">
+      <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxAq0KApsIv_zRKQ5QI6F_I2HT4qxPg4cyQ7shPMmT9JahwnkxQjl6iYrmfGKySLG1M4hGduymlyNxsf2vC18-nD5yN4g6BP5jDzDVRDBBxMTBVsxiecvuYgfRKU6iCBp8UJelISp7A-mMDFx7oSO9QQpvg1R8FB-kGgi44sjKk_e20JaDLW1BI5oAvlbeONKqp_NckPnxwpb2n4KipGiKLMbfcfbr6zGFc0jPwp58HgVb6_ytGPUfqcdBUBE1PHijCB3NGxqNtYw" alt="Technology class" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"/>
+    </div>
+    <div class="rounded-lg overflow-hidden h-52 md:h-64 col-span-2 shadow-card hover:shadow-card-hover transition-shadow">
+      <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1pTqgFOacT5bAqamA4EoQ7E80t3RYpC4l3xBORPTdxDbIVLPid0jf-X3jSwFHPYcY84UNi6WXYdQF3d17XLgzszZAa1SdyaXXrXd3zR8c-5GBF7UtTfBEG-9Ce5tTNn-UCcx5qtoCVJkB7COZy_G8XdLzHxElo1WeZOt-9Y3tMLr27nbzrko3VrAhzSYQW9SR3zuMIbZLW10eU7UkO0mjdj3H4D54Mlf8-4GRTTLWRpFlDkLViQUj36IBLuAY4V3VtpR457Lm1-s" alt="Robotics" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"/>
+    </div>
+    <div class="rounded-lg overflow-hidden h-52 md:h-64 shadow-card hover:shadow-card-hover transition-shadow">
+      <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaod6iyFRNWXtyPLX_mq6VHH5sB2pVY1bXiV-N5x3Hi42sVH2DY-VEuuXvxraN5nAMNPCyCjqCpZ8Yvi-AOoJmvJO3OnE9hEeArkfVQWs_jwmXwffxKd_tEKWeTP7QCfU8joKX54B_UYfNe7irqrrUAhsUkrovpVnGYkfOyO65EWcOGsNQWd7tHxaXBYf9RvIRQeyT6BS46LxjkUiecuQczAdAOc-OtWkPowsWtRKlNZRvZ_UaJiIkZ5zBAGYI-Af1MqQltz8kJqE" alt="Sports" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"/>
+    </div>
+  </div>
+</section>
+
+<!-- ─── ADMISSIONS CTA ─────────────────────────────────────────── -->
+<section id="admissions" class="relative overflow-hidden py-24">
+  <!-- Amber gradient background -->
+  <div class="absolute inset-0 bg-gradient-to-br from-[#815500] via-[#e8a020] to-[#ffb94c] -z-10"></div>
+  <!-- Decorative blobs on CTA -->
+  <div class="absolute top-0 right-0 w-80 h-80 rounded-full bg-white/10 translate-x-1/2 -translate-y-1/2 blur-2xl pointer-events-none"></div>
+  <div class="absolute bottom-0 left-0 w-96 h-96 rounded-full bg-black/10 -translate-x-1/3 translate-y-1/3 blur-3xl pointer-events-none"></div>
+
+  <div class="max-w-site mx-auto px-5 md:px-8 text-center relative z-10 space-y-8">
+    <div class="flex items-center justify-center gap-2">
+      <span class="w-2 h-2 rounded-full bg-white/60"></span>
+      <span class="text-label-md font-bold text-white/80 tracking-[.2em] uppercase">Enroll Today</span>
+    </div>
+    <h2 class="font-display text-4xl md:text-5xl font-bold text-white max-w-3xl mx-auto leading-tight">
+      Begin Your Child's Journey to Excellence
+    </h2>
+    <p class="text-body-lg text-white/85 max-w-xl mx-auto">
+      Applications for the 2026–27 academic year are now open. Limited places available across all year groups. Apply early to secure your child's spot.
+    </p>
+
+    <!-- Admissions info cards -->
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-2xl mx-auto text-left mt-8">
+      <div class="bg-white/15 rounded-lg p-5 backdrop-blur-sm border border-white/20">
+        <span class="material-symbols-outlined text-white text-2xl">event</span>
+        <p class="font-semibold text-white mt-2">Open Days</p>
+        <p class="text-white/75 text-sm mt-1">Every Saturday, 9 AM – 12 PM</p>
+      </div>
+      <div class="bg-white/15 rounded-lg p-5 backdrop-blur-sm border border-white/20">
+        <span class="material-symbols-outlined text-white text-2xl">description</span>
+        <p class="font-semibold text-white mt-2">Apply Online</p>
+        <p class="text-white/75 text-sm mt-1">Takes just 15 minutes to complete</p>
+      </div>
+      <div class="bg-white/15 rounded-lg p-5 backdrop-blur-sm border border-white/20">
+        <span class="material-symbols-outlined text-white text-2xl">support_agent</span>
+        <p class="font-semibold text-white mt-2">Admissions Team</p>
+        <p class="text-white/75 text-sm mt-1">Mon–Fri, 8 AM – 5 PM</p>
+      </div>
+    </div>
+
+    <div class="flex flex-col sm:flex-row gap-4 justify-center pt-4">
+      <a href="#contact" class="bg-white text-[#815500] px-10 py-4 rounded-full text-label-md font-bold hover:bg-[#1c1b1b] hover:text-white transition-colors shadow-lg">
+        Apply Now — 2026/27
+      </a>
+      <a href="tel:+18007009999" class="border-2 border-white text-white px-10 py-4 rounded-full text-label-md font-bold hover:bg-white hover:text-[#815500] transition-colors">
+        Speak to Admissions
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CONTACT ───────────────────────────────────────────────── -->
+<section id="contact" class="max-w-site mx-auto px-5 md:px-8 py-20">
+  <div class="text-center space-y-3 mb-14 fade-up">
+    <div class="flex items-center justify-center gap-2">
+      <span class="w-2 h-2 rounded-full bg-[#1b6c42]"></span>
+      <span class="text-label-md font-bold text-[#514534] tracking-[.2em] uppercase">Contact Us</span>
+    </div>
+    <h2 class="font-display text-headline-lg font-semibold text-[#1c1b1b]">Get in Touch</h2>
+    <p class="text-body-md text-[#514534] max-w-lg mx-auto">Have questions about admissions, programmes, or campus life? We'd love to hear from you.</p>
+  </div>
+
+  <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+
+    <!-- Contact Info -->
+    <div class="space-y-8 fade-up">
+      <div class="flex items-start gap-4">
+        <div class="w-12 h-12 rounded-full bg-[#e8a020]/15 flex items-center justify-center flex-shrink-0">
+          <span class="material-symbols-outlined text-[#815500]">location_on</span>
+        </div>
+        <div>
+          <p class="font-semibold text-[#1c1b1b] text-body-md">Our Address</p>
+          <p class="text-body-md text-[#514534] mt-1">123 Academy Boulevard, Educational Hills, Green Valley, GV 10045</p>
+        </div>
+      </div>
+
+      <div class="flex items-start gap-4">
+        <div class="w-12 h-12 rounded-full bg-[#1b6c42]/15 flex items-center justify-center flex-shrink-0">
+          <span class="material-symbols-outlined text-[#1b6c42]">call</span>
+        </div>
+        <div>
+          <p class="font-semibold text-[#1c1b1b] text-body-md">Phone</p>
+          <p class="text-body-md text-[#514534] mt-1">(84) 1800 700 999</p>
+          <p class="text-body-md text-[#514534]">Mon–Fri, 8:00 AM – 5:00 PM</p>
+        </div>
+      </div>
+
+      <div class="flex items-start gap-4">
+        <div class="w-12 h-12 rounded-full bg-[#b02d21]/10 flex items-center justify-center flex-shrink-0">
+          <span class="material-symbols-outlined text-[#b02d21]">mail</span>
+        </div>
+        <div>
+          <p class="font-semibold text-[#1c1b1b] text-body-md">Email</p>
+          <p class="text-body-md text-[#514534] mt-1">admissions@ethosacademy.edu</p>
+          <p class="text-body-md text-[#514534]">info@ethosacademy.edu</p>
+        </div>
+      </div>
+
+      <!-- Map placeholder -->
+      <div class="rounded-lg overflow-hidden h-52 bg-[#eae7e7] flex items-center justify-center border border-[#d6c4ae]">
+        <div class="text-center text-[#514534]">
+          <span class="material-symbols-outlined text-4xl text-[#847562]">map</span>
+          <p class="text-body-md mt-2">Interactive map coming soon</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="bg-white rounded-lg p-8 shadow-card fade-up" style="transition-delay:.1s">
+      <h3 class="font-display text-2xl font-semibold text-[#1c1b1b] mb-6">Send Us a Message</h3>
+      <form class="space-y-5" onsubmit="handleForm(event)">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-label-md text-[#514534] mb-1.5" for="fname">First Name</label>
+            <input id="fname" type="text" placeholder="Jane" class="w-full px-4 py-3 rounded-lg border border-[#d6c4ae] bg-[#fcf9f8] text-[#1c1b1b] text-body-md focus:border-[#1b6c42] transition-colors" required/>
+          </div>
+          <div>
+            <label class="block text-label-md text-[#514534] mb-1.5" for="lname">Last Name</label>
+            <input id="lname" type="text" placeholder="Smith" class="w-full px-4 py-3 rounded-lg border border-[#d6c4ae] bg-[#fcf9f8] text-[#1c1b1b] text-body-md focus:border-[#1b6c42] transition-colors" required/>
+          </div>
+        </div>
+        <div>
+          <label class="block text-label-md text-[#514534] mb-1.5" for="email">Email Address</label>
+          <input id="email" type="email" placeholder="jane@example.com" class="w-full px-4 py-3 rounded-lg border border-[#d6c4ae] bg-[#fcf9f8] text-[#1c1b1b] text-body-md focus:border-[#1b6c42] transition-colors" required/>
+        </div>
+        <div>
+          <label class="block text-label-md text-[#514534] mb-1.5" for="subject">I'm enquiring about</label>
+          <select id="subject" class="w-full px-4 py-3 rounded-lg border border-[#d6c4ae] bg-[#fcf9f8] text-[#1c1b1b] text-body-md focus:border-[#1b6c42] transition-colors">
+            <option value="">Select a topic…</option>
+            <option>Admissions & Enrolment</option>
+            <option>Academic Programmes</option>
+            <option>Open Day Booking</option>
+            <option>Campus Facilities</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-label-md text-[#514534] mb-1.5" for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="Tell us a bit about your child and what you're looking for…" class="w-full px-4 py-3 rounded-lg border border-[#d6c4ae] bg-[#fcf9f8] text-[#1c1b1b] text-body-md focus:border-[#1b6c42] transition-colors resize-none" required></textarea>
+        </div>
+        <button type="submit" class="w-full bg-[#e8a020] text-white py-4 rounded-full text-label-md font-bold hover:bg-[#815500] transition-colors flex items-center justify-center gap-2">
+          Send Message <span class="material-symbols-outlined text-sm">send</span>
+        </button>
+        <p id="form-success" class="hidden text-center text-[#1b6c42] font-semibold text-body-md pt-1">
+          <span class="material-symbols-outlined align-middle" style="font-variation-settings:'FILL' 1;">check_circle</span>
+          Thank you! We'll be in touch within 24 hours.
+        </p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ─── FOOTER ────────────────────────────────────────────────── -->
+<footer class="bg-[#1c1b1b] text-white mt-8">
+  <div class="max-w-site mx-auto px-5 md:px-8 pt-16 pb-8">
+
+    <!-- Top grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+
+      <!-- Brand -->
+      <div class="space-y-5 lg:col-span-1">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-full bg-[#e8a020] flex items-center justify-center">
+            <span class="material-symbols-outlined text-white text-base" style="font-variation-settings:'FILL' 1,'opsz' 20;">school</span>
+          </div>
+          <span class="font-display font-bold text-xl text-white leading-none">Tanya Convent<br><span class="text-[#ffb94c]">School</span></span>
+        </div>
+        <p class="text-body-md text-white/60 leading-relaxed">
+          Dedicated to nurturing minds, inspiring hearts, and building futures since 1999.
+        </p>
+        <div class="flex gap-3">
+          <a href="#" class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-white/70 hover:bg-[#e8a020] hover:text-white transition-all" aria-label="Facebook">
+            <span class="material-symbols-outlined text-base">public</span>
+          </a>
+          <a href="#" class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-white/70 hover:bg-[#e8a020] hover:text-white transition-all" aria-label="Instagram">
+            <span class="material-symbols-outlined text-base">photo_camera</span>
+          </a>
+          <a href="#" class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-white/70 hover:bg-[#e8a020] hover:text-white transition-all" aria-label="YouTube">
+            <span class="material-symbols-outlined text-base">play_circle</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="space-y-5">
+        <h4 class="text-label-md font-bold text-white uppercase tracking-wider">Quick Links</h4>
+        <ul class="space-y-3">
+          <li><a href="#home" class="text-body-md text-white/60 hover:text-[#ffb94c] transition-colors">Home</a></li>
+          <li><a href="#about" class="text-body-md text-white/60 hover:text-[#ffb94c] transition-colors">About Us</a></li>
+          <li><a href="#academics" class="text-body-md text-white/60 hover:text-[#ffb94c] transition-colors">Academics</a></li>
+          <li><a href="#faculty" class="text-body-md text-white/60 hover:text-[#ffb94c] transition-colors">Faculty</a></li>
+          <li><a href="#news" class="text-body-md text-white/60 hover:text-[#ffb94c] transition-colors">News & Events</a></li>
+        </ul>
+      </div>
+
+      <!-- Resources -->
+      <div class="space-y-5">
+        <h4 class="text-label-md font-bold text-white uppercase tracking-wider">Resources</h4>
+        <ul class="space-y-3">
+          <li><a href="#" class="text-body-md text-white/60 hover:text-[#ffb94c] transition-colors">Academic Calendar</a></li>
+          <li><a href="#" class="text-body-md text-white/60 hover:text-[#ffb94c] transition-colors">Student Portal</a></li>
+          <li><a href="#" class="text-body-md text-white/60 hover:text-[#ffb94c] transition-colors">Staff Login</a></li>
+          <li><a href="#" class="text-body-md text-white/60 hover:text-[#ffb94c] transition-colors">Photo Gallery</a></li>
+          <li><a href="#" class="text-body-md text-white/60 hover:text-[#ffb94c] transition-colors">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="space-y-5">
+        <h4 class="text-label-md font-bold text-white uppercase tracking-wider">Contact</h4>
+        <div class="space-y-4">
+          <p class="flex items-start gap-3 text-body-md text-white/60">
+            <span class="material-symbols-outlined text-[#e8a020] text-base mt-0.5">location_on</span>
+            123 Academy Blvd, Educational Hills, Green Valley
+          </p>
+          <p class="flex items-center gap-3 text-body-md text-white/60">
+            <span class="material-symbols-outlined text-[#e8a020] text-base">call</span>
+            (84) 1800 700 999
+          </p>
+          <p class="flex items-center gap-3 text-body-md text-white/60">
+            <span class="material-symbols-outlined text-[#e8a020] text-base">mail</span>
+            info@ethosacademy.edu
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-label-md text-white/40">
+      <p>© 2026 Tanya Convent School. All rights reserved.</p>
+      <p class="flex items-center gap-1">
+        Made with
+        <span class="material-symbols-outlined text-[#b02d21] text-sm mx-0.5" style="font-variation-settings:'FILL' 1;">favorite</span>
+        for our students
+      </p>
+    </div>
+  </div>
+</footer>
+
+<!-- ─── SCRIPTS ───────────────────────────────────────────────── -->
+<script>
+  // Mobile menu toggle
+  const burger = document.getElementById('burger');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const lines = burger.querySelectorAll('.burger-line');
+  let menuOpen = false;
+
+  burger.addEventListener('click', () => {
+    menuOpen = !menuOpen;
+    mobileMenu.classList.toggle('open', menuOpen);
+    lines[0].style.transform = menuOpen ? 'translateY(8px) rotate(45deg)' : '';
+    lines[1].style.opacity = menuOpen ? '0' : '1';
+    lines[2].style.transform = menuOpen ? 'translateY(-8px) rotate(-45deg)' : '';
+  });
+
+  // Close mobile menu on link click
+  mobileMenu.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      menuOpen = false;
+      mobileMenu.classList.remove('open');
+      lines.forEach(l => { l.style.transform = ''; l.style.opacity = '1'; });
+    });
+  });
+
+  // Scroll-triggered fade-up
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+  // Nav active state on scroll
+  const sections = document.querySelectorAll('[id]');
+  const navLinks = document.querySelectorAll('header nav a[href^="#"]');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => {
+      if (window.scrollY >= s.offsetTop - 100) current = s.id;
+    });
+    navLinks.forEach(a => {
+      const active = a.getAttribute('href') === '#' + current;
+      a.classList.toggle('text-[#815500]', active);
+      a.classList.toggle('border-b-2', active);
+      a.classList.toggle('border-[#815500]', active);
+      a.classList.toggle('pb-0.5', active);
+      a.classList.toggle('text-[#514534]', !active);
+    });
+  });
+
+  // Contact form mock submission
+  function handleForm(e) {
+    e.preventDefault();
+    const btn = e.target.querySelector('button[type=submit]');
+    btn.textContent = 'Sending…';
+    btn.disabled = true;
+    setTimeout(() => {
+      btn.classList.add('hidden');
+      document.getElementById('form-success').classList.remove('hidden');
+      e.target.reset();
+    }, 1200);
+  }
+
+  // Button press micro-interaction
+  document.querySelectorAll('button, a.rounded-full').forEach(el => {
+    el.addEventListener('mousedown', () => el.style.transform = 'scale(0.96)');
+    el.addEventListener('mouseup',   () => el.style.transform = '');
+    el.addEventListener('mouseleave',() => el.style.transform = '');
+  });
+</script>
+</body>
+</html>
